@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Pedidos Registrados</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Cliente</th>
+            <th>Producto</th>
+            <th>Cantidad</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for pedido in pedidos %}
+        <tr>
+            <td>{{ pedido.id }}</td>
+            <td>{{ pedido.cliente }}</td>
+            <td>{{ pedido.producto }}</td>
+            <td>{{ pedido.cantidad }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<!-- Botón para regresar al inicio -->
+<div class="mt-4">
+    <a href="/" class="btn btn-secondary">Regresar al Inicio</a>
+</div>
+{% endblock %}

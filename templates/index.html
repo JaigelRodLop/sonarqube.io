@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Crear Pedido</h2>
+<form method="POST" action="/crear-pedido" class="mt-3">
+    <div class="mb-3">
+        <label for="cliente" class="form-label">Cliente</label>
+        <input type="text" class="form-control" id="cliente" name="cliente" required>
+    </div>
+    <div class="mb-3">
+        <label for="producto" class="form-label">Producto</label>
+        <input type="text" class="form-control" id="producto" name="producto" required>
+    </div>
+    <div class="mb-3">
+        <label for="cantidad" class="form-label">Cantidad</label>
+        <input type="number" class="form-control" id="cantidad" name="cantidad" required>
+    </div>
+    <button type="submit" class="btn btn-success">Registrar Pedido</button>
+</form>
+
+<!-- Botón para ver pedidos -->
+<div class="mt-4">
+    <a href="/pedidos.html" class="btn btn-primary">Ver Pedidos</a>
+</div>
+{% endblock %}
